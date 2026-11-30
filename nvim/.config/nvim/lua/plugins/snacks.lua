@@ -1,5 +1,14 @@
 local function stop_insert() vim.cmd.stopinsert() end
 
+local ignored_items = {
+  'package-lock.json',
+  'pnpm-lock.yaml',
+  'yarn.lock',
+  '*test.{ts,tsx,js,jsx}',
+  '*spec.{ts,tsx,js,jsx}',
+  '*_spec.rb',
+}
+
 vim.pack.add { 'gh:folke/snacks.nvim' }
 require('snacks').setup {
   bigfile = {
@@ -87,7 +96,7 @@ Map {
     Snacks.picker.git_log {
       confirm = function(picker, item)
         picker:close()
-        local cmd = 'CodeDiff ' .. item.commit .. ' ' .. item.commit .. '~1'
+        local cmd = 'DiffviewOpen ' .. item.commit
         if item then picker:norm(function() vim.cmd(cmd) end) end
       end,
     }
@@ -192,6 +201,17 @@ Map {
 }
 Map {
   '<leader>sw',
+  function()
+    Snacks.picker.grep_word {
+      hidden = true,
+      exclude = ignored_items,
+    }
+  end,
+  desc = 'Visual selection or word',
+  mode = { 'n', 'x' },
+}
+Map {
+  '<leader>sW',
   function() Snacks.picker.grep_word { hidden = true } end,
   desc = 'Visual selection or word',
   mode = { 'n', 'x' },
@@ -207,13 +227,7 @@ Map {
     local truncate_width = vim.api.nvim_win_get_width(0) * 0.8
     Snacks.picker.grep {
       hidden = true,
-      exclude = {
-        'package-lock.json',
-        'pnpm-lock.yaml',
-        'yarn.lock',
-        '*test.{ts,tsx,js,jsx}',
-        '*_spec.rb',
-      },
+      exclude = ignored_items,
       formatters = {
         file = {
           truncate = truncate_width,
@@ -231,11 +245,6 @@ Map {
     local truncate_width = vim.api.nvim_win_get_width(0) * 0.8
     Snacks.picker.grep {
       hidden = true,
-      exclude = {
-        'package-lock.json',
-        'pnpm-lock.yaml',
-        'yarn.lock',
-      },
       formatters = {
         file = {
           truncate = truncate_width,
