@@ -22,12 +22,7 @@ vim.lsp.enable {
 vim.pack.add { 'gh:b0o/schemastore.nvim' }
 
 -- Typescript LSP
-vim.pack.add {
-  'gh:nvim-lua/plenary.nvim',
-  'gh:pmizio/typescript-tools.nvim',
-}
-require('typescript-tools').setup {}
-Map { '<leader>lg', '<cmd>TSToolsGoToSourceDefinition<cr>', desc = 'TS: Go to Source Definition' }
+Map { '<leader>lg', '<cmd>LspTypescriptGoToSourceDefinition<cr>', desc = 'TS: Go to Source Definition' }
 
 -- `lazydev` configures Lua LSP for your Neovim config, runtime and plugins
 -- used for completion, annotations and signatures of Neovim apis

@@ -11,7 +11,7 @@ local ensure_installed = {
   'sleek', -- SQL
   'stylua',
   'tailwindcss',
-  'ts_ls',
+  'tsc',
   -- 'emmet_language_server',
   -- 'gopls',
   -- 'intelephense',
@@ -39,6 +39,6 @@ vim.pack.add {
 }
 require('mason').setup {}
 require('mason-lspconfig').setup {
-  automatic_enable = { exclude = { 'ts_ls' } },
+  automatic_enable = { exclude = { 'oxfmt' } },
 }
 require('mason-tool-installer').setup { ensure_installed = ensure_installed }
