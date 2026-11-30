@@ -1,4 +1,4 @@
-config_version = 14
+config_version = 20
 
 [backdrop]
 blur_intensity = 0.14999999664723873
@@ -12,7 +12,7 @@ end = [ "tray", "cpu", "ram", "network", "brightness", "battery", "keyboard_layo
 font_family = "Asap"
 margin_edge = 4
 margin_ends = 200
-start = [ "Overview", "volume", "media" ]
+start = [ "Overview", "volume", "media", "bar" ]
 
 [control_center]
 sidebar = "full"
@@ -83,7 +83,7 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@eDP-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -110,7 +110,7 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@eDP-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -127,6 +127,13 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@eDP-1" ]
 
 [nightlight]
 enabled = true
+
+[plugin_settings."lfdominguez/claude-sessions"]
+bar_limits = "all"
+bar_limits_style = "ring"
+
+[plugins]
+enabled = [ "lfdominguez/claude-sessions" ]
 
 [shell]
 font_family = "Asap"
@@ -152,13 +159,13 @@ mode = "dark"
     community_ids = [ "spicetify" ]
 
 [wallpaper.default]
-path = "/home/oliveira/Pictures/Wallpapers/viynhsjiiet11.png"
+path = "/home/oliveira/Pictures/Wallpapers/Arch Wallpapers/2.jpg"
 
 [wallpaper.last]
-path = "/home/oliveira/Pictures/Wallpapers/viynhsjiiet11.png"
+path = "/home/oliveira/Pictures/Wallpapers/Arch Wallpapers/2.jpg"
 
 [wallpaper.monitors.DP-1]
-path = "/home/oliveira/Pictures/Wallpapers/viynhsjiiet11.png"
+path = "/home/oliveira/Pictures/Wallpapers/Arch Wallpapers/2.jpg"
 
 [wallpaper.monitors.eDP-1]
 path = "/home/oliveira/Pictures/Wallpapers/Arch Wallpapers/2.jpg"
@@ -211,6 +218,9 @@ type = "custom_button"
 
     [widget.Overview.actions]
     left = "exec niri msg action toggle-overview"
+
+[widget.bar]
+type = "lfdominguez/claude-sessions:bar"
 
 [widget.bluetooth]
 enabled = false
