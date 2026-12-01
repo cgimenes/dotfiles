@@ -129,8 +129,11 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@eDP-1" ]
 enabled = true
 
 [plugin_settings."lfdominguez/claude-sessions"]
-bar_limits = "all"
+bar_limits = "5h_7d"
 bar_limits_style = "ring"
+
+    [plugin_settings."lfdominguez/claude-sessions".account_labels]
+    "~/.claude" = "Mine"
 
 [plugins]
 enabled = [ "lfdominguez/claude-sessions" ]
@@ -230,7 +233,9 @@ format = "{:%H:%M} • {:%d %b}"
 
 [widget.cpu]
 display = "text"
+show_glyph = false
 show_label = false
+visualization = "graph"
 
 [widget.keyboard_layout]
 display = "full"
@@ -246,8 +251,10 @@ hide_inactive = true
 
 [widget.ram]
 display = "text"
+show_glyph = false
 show_label = false
 stat = "ram_pct"
+visualization = "graph"
 
 [widget.volume.effects_profile_glyphs]
 Edifier = "device-speaker"
