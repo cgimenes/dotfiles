@@ -16,7 +16,7 @@ binds {
         spawn "kitty" "-e" "yazi";
     }
     Mod+Shift+E hotkey-overlay-title="GUI File Manager" {
-        spawn "pcmanfm";
+        spawn "luciole";
     }
     Mod+G hotkey-overlay-title="HLedger UI" {
         spawn "footclient" "-e" "hledger-ui";

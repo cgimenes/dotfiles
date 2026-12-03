@@ -8,6 +8,7 @@ aur_packages=(
 	"kanagawa-icon-theme-git"
 	"librewolf-bin"
 	"limusic-bin"
+	"luciole-git"
 	"pet-bin"
 	"simple-mtpfs"
 	"slack-desktop"
