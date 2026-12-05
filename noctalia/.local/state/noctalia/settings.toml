@@ -205,6 +205,10 @@ enabled = [ "lfdominguez/claude-sessions", "noctalia/umbriel-companion" ]
 
 [shell]
 font_family = "Asap"
+polkit_agent = true
+
+    [shell.greeter_sync]
+    auto_sync = true
 
     [shell.launcher]
     categories = false
