@@ -53,7 +53,7 @@ workspaces = 5
 
 [[workspace]]
 index = 1
-layout.mode = "scrolling"
+layout.mode = "dwindle"
 
 [[workspace]]
 index = 2
