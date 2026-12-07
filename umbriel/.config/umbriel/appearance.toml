@@ -1,0 +1,33 @@
+[appearance]
+border_width = 2
+corner_radius = 12
+
+# Applications using ext_background_effect_v1 ask for blur on their own surface.
+# Set to false to stop offering blur to them and ignore their requests.
+# client_requests = true
+
+[appearance.blur]
+radius = 3
+
+[appearance.shadow]
+softness = 30
+offset_x = 0
+offset_y = 5
+
+[colors]
+accent_primary = "#76946aff"
+error = "#c34043ff"
+shadow = "#1f1f2870"
+insert_hint = "#76946a80"
+
+[colors.border]
+focused = "#76946aff"
+unfocused = "#1f1f28ff"
+
+[colors.tab_bar]
+active = "#76946aff"
+active_unfocused = "#21321aff"
+urgent = "#c34043ff"
+
+[overview]
+shortcuts = false

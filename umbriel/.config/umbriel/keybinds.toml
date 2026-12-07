@@ -1,0 +1,140 @@
+[keybinds]
+
+# Applications
+"Mod+Return" = { action = "spawn footclient", repeat = false }
+"Mod+Ctrl+Return" = { action = "spawn footclient -e $SHELL -i -c ta", repeat = false }
+"Mod+Shift+Return" = { action = "spawn footclient -e $SHELL -i -c tn", repeat = false }
+"Mod+E" = { action = "spawn kitty -e yazi", repeat = false }
+"Mod+Shift+E" = { action = "spawn luciole", repeat = false }
+"Mod+G" = { action = "spawn footclient -e hledger-ui", repeat = false }
+"Mod+Shift+G" = { action = "spawn footclient -D ~/ledger -e nvim $LEDGER_FILE", repeat = false }
+"Mod+B" = { action = "spawn footclient -a bluetui -e bluetui", repeat = false }
+"Mod+Shift+N" = { action = "spawn footclient -D ~/Obsidian -e nvim", repeat = false }
+"Mod+W" = { action = "spawn footclient -a wiremix -e ~/.cargo/bin/wiremix", repeat = false }
+
+# Noctalia
+"Mod+D" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+S" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+Comma" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+"Mod+Ctrl+Q" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+
+# Media, volume and brightness
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPause" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Screenshots
+"Print" = { action = "spawn grim -g \"$(slurp)\" - | satty -f -", repeat = false }
+"Ctrl+Print" = { action = "spawn grim - | satty -f -", repeat = false }
+
+# System
+"Mod+Tab" = { action = "overview-toggle", repeat = false }
+"Mod+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Shift+P" = { action = "dpms-off", repeat = false }
+
+# Window management
+"Mod+Shift+C" = { action = "window-close", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Shift+Space" = { action = "window-toggle-floating", repeat = false }
+"Mod+Space" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+T" = { action = "column-toggle-tabbed", repeat = false }
+
+# Focus and movement
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-up"
+"Mod+L" = "window-focus-right"
+
+# Move windows
+"Mod+Shift+H" = "window-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "window-move-right"
+
+# Outputs
+"Mod+Ctrl+H" = "output-focus-left"
+"Mod+Ctrl+J" = "output-focus-down"
+"Mod+Ctrl+K" = "output-focus-up"
+"Mod+Ctrl+L" = "output-focus-right"
+"Mod+Ctrl+Shift+H" = "window-move-to-output-left"
+"Mod+Ctrl+Shift+J" = "window-move-to-output-down"
+"Mod+Ctrl+Shift+K" = "window-move-to-output-up"
+"Mod+Ctrl+Shift+L" = "window-move-to-output-right"
+
+# Window state and layout
+#"Mod+R" = "window-cycle-primary-extent"
+#"Mod+Shift+R" = "window-cycle-primary-extent-back"
+#"Mod+Minus" = "window-modify-primary-extent -0.02"
+#"Mod+Equal" = "window-modify-primary-extent +0.02"
+#"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
+#"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+#"Mod+Comma" = "window-consume-left"
+#"Mod+Period" = "window-consume-right"
+#"Mod+Ctrl+Comma" = "window-consume-from-left"
+#"Mod+Ctrl+Period" = "window-consume-from-right"
+# Needs layout.mode = "dwindle".
+# "Mod+Alt+T" = "layout-toggle-split"
+#"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+#"Mod+Alt+Right" = "column-focus-tab-next"
+#"Mod+Alt+Left" = "column-focus-tab-previous"
+#"Mod+WheelUp" = "window-focus-left"
+#"Mod+WheelDown" = "window-focus-right"
+
+# Workspaces
+"Mod+U" = "workspace-next"
+"Mod+I" = "workspace-previous"
+"Mod+Shift+U" = "window-move-to-workspace-next"
+"Mod+Shift+I" = "window-move-to-workspace-previous"
+"Mod+Ctrl+U" = "workspace-move-down"
+"Mod+Ctrl+I" = "workspace-move-up"
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+7" = "workspace-switch 7"
+"Mod+8" = "workspace-switch 8"
+"Mod+9" = "workspace-switch 9"
+"Mod+Shift+1" = "window-move-to-workspace-silent 1"
+"Mod+Shift+2" = "window-move-to-workspace-silent 2"
+"Mod+Shift+3" = "window-move-to-workspace-silent 3"
+"Mod+Shift+4" = "window-move-to-workspace-silent 4"
+"Mod+Shift+5" = "window-move-to-workspace-silent 5"
+"Mod+Shift+6" = "window-move-to-workspace-silent 6"
+"Mod+Shift+7" = "window-move-to-workspace-silent 7"
+"Mod+Shift+8" = "window-move-to-workspace-silent 8"
+"Mod+Shift+9" = "window-move-to-workspace-silent 9"
+
+# Mouse wheel
+"Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
+"Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
+"Mod+Ctrl+WheelDown" = { action = "column-move-to-workspace-next", cooldown_ms = 150 }
+"Mod+Ctrl+WheelUp" = { action = "column-move-to-workspace-previous", cooldown_ms = 150 }
+"Mod+WheelRight" = "window-focus-right"
+"Mod+WheelLeft" = "window-focus-left"
+"Mod+Ctrl+WheelRight" = "window-move-right"
+"Mod+Ctrl+WheelLeft" = "window-move-left"
+"Mod+Shift+WheelDown" = "window-focus-right"
+"Mod+Shift+WheelUp" = "window-focus-left"
+"Mod+Ctrl+Shift+WheelDown" = "window-move-right"
+"Mod+Ctrl+Shift+WheelUp" = "window-move-left"
+
+# Columns and sizing
+"Mod+BracketLeft" = "window-consume-or-expel-left"
+"Mod+BracketRight" = "window-consume-or-expel-right"
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-secondary-extent"
+"Mod+C" = "column-center"
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent +0.1"
+"Mod+Shift+Minus" = "window-modify-secondary-extent -0.1"
+"Mod+Shift+Equal" = "window-modify-secondary-extent +0.1"

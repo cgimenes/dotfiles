@@ -1,0 +1,19 @@
+[input.keyboard]
+layout = "us,br"
+variant = "intl,thinkpad"
+options = "grp:alt_space_toggle,ctrl:nocaps"
+repeat_rate = 50
+repeat_delay = 250
+numlock_toggle = true
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+
+[input.mouse]
+accel_profile = "flat"
+sensitivity = -0.2
+
+[input.cursor]
+theme = "Bibata-Modern-Classic"
+size = 24

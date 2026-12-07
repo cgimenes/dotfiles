@@ -1,0 +1,29 @@
+[animation.workspaces]
+curve = "spring:0.9,923"
+
+[animation.windows_move]
+curve = "spring:0.9,923"
+
+[animation.windows_resize]
+curve = "spring:0.9,923"
+
+[animation.overview]
+curve = "spring:0.9,923"
+
+[animation.windows_in]
+curve = "easeout"
+duration_ms = 150
+
+[animation.windows_out]
+curve = "easeout"
+duration_ms = 150
+
+# Shade over a window while a modal dialog is attached to it.
+# [animation.dialogs]
+# dim = 0.3
+
+# Darken the output below a launcher while it is visible:
+# [[layer_rule]]
+# match.namespace = "^vicinae$"
+# dim_behind = 0.5
+# Window rules accept dim_behind too: https://docs.noctalia.dev/umbriel/window-rules-appearance/#dim-behind
