@@ -70,23 +70,9 @@
 "Mod+Ctrl+Shift+L" = "window-move-to-output-right"
 
 # Window state and layout
-#"Mod+R" = "window-cycle-primary-extent"
-#"Mod+Shift+R" = "window-cycle-primary-extent-back"
-#"Mod+Minus" = "window-modify-primary-extent -0.02"
-#"Mod+Equal" = "window-modify-primary-extent +0.02"
-#"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
-#"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
-#"Mod+Comma" = "window-consume-left"
-#"Mod+Period" = "window-consume-right"
-#"Mod+Ctrl+Comma" = "window-consume-from-left"
-#"Mod+Ctrl+Period" = "window-consume-from-right"
-# Needs layout.mode = "dwindle".
-# "Mod+Alt+T" = "layout-toggle-split"
-#"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Alt+T" = "layout-toggle-split"
 #"Mod+Alt+Right" = "column-focus-tab-next"
 #"Mod+Alt+Left" = "column-focus-tab-previous"
-#"Mod+WheelUp" = "window-focus-left"
-#"Mod+WheelDown" = "window-focus-right"
 
 # Workspaces
 "Mod+U" = "workspace-next"
@@ -129,8 +115,6 @@
 "Mod+Ctrl+Shift+WheelUp" = "window-move-left"
 
 # Columns and sizing
-"Mod+BracketLeft" = "window-consume-or-expel-left"
-"Mod+BracketRight" = "window-consume-or-expel-right"
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-secondary-extent"
 "Mod+C" = "column-center"
