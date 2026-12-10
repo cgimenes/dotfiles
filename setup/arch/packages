@@ -60,6 +60,7 @@ ledger
 less
 lib32-pipewire
 libva-intel-driver
+luciole
 lxappearance
 lxsession
 man-db
@@ -123,6 +124,7 @@ ttf-nerd-fonts-symbols-mono
 ttf-roboto-mono-nerd
 udiskie
 ueberzugpp
+umbriel
 unzip
 uv
 vim
@@ -130,6 +132,7 @@ vulkan-intel
 wl-clipboard
 xclip
 xdg-desktop-portal-gtk
+xdg-desktop-portal-umbriel
 xf86-input-libinput
 xorg-xinput
 xorg-xkill
