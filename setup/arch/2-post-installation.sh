@@ -2,6 +2,7 @@
 
 aur_packages=(
 	"betterlockscreen"
+	"bibata-cursor-theme-bin"
 	"brave-bin"
 	"bruno-bin"
 	"kanagawa-gtk-theme-git"
