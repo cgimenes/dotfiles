@@ -15,20 +15,4 @@ workspaces = 5
 
 [[workspace]]
 index = 1
-layout.mode = "dwindle"
-
-[[workspace]]
-index = 2
-layout.mode = "dwindle"
-
-[[workspace]]
-index = 3
-layout.mode = "dwindle"
-
-[[workspace]]
-index = 4
-layout.mode = "dwindle"
-
-[[workspace]]
-index = 5
-layout.mode = "dwindle"
+layout.mode = "scrolling"

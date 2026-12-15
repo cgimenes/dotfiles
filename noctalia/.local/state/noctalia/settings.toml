@@ -11,7 +11,7 @@ center = [ "bar_2", "workspaces", "privacy" ]
 end = [ "tray", "cpu", "ram", "network", "brightness", "battery", "keyboard_layout", "control-center", "clock" ]
 font_family = "Asap"
 margin_edge = 4
-margin_ends = 200
+margin_ends = "5%"
 start = [ "Overview", "volume", "media", "bar" ]
 
 [control_center]
