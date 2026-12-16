@@ -47,12 +47,6 @@ Map {
 vim.pack.add { 'gh:nvim-mini/mini.diff' }
 require('mini.diff').setup {
   view = { style = 'sign', signs = { add = '┃', change = '┃', delete = '▁' } },
-  mappings = {
-    goto_first = '[C',
-    goto_prev = '[c',
-    goto_next = ']c',
-    goto_last = ']C',
-  },
 }
 
 -- Octo.nvim (GitHub PRs and Issues)

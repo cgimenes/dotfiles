@@ -11,8 +11,13 @@ end
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ','
 
--- Clear highlights on search when pressing <Esc> in normal mode
-vim.keymap.set('n', '<Esc>', '<cmd>nohlsearch<CR>')
+-- Esc+ (clears hlsearch & multicursors)
+local mc_ns = vim.api.nvim_create_namespace 'nvim.multicursor' -- find ID of nvim.multicursor namespace
+vim.keymap.set('n', '<Esc>', function()
+  vim.cmd 'noh'
+  vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
+  return '<Esc>' -- with `expr = true` the string the function returns is what Neovim actually "types"
+end, { expr = true, desc = 'Esc+: clear hlsearch and multicursors' })
 
 vim.keymap.set({ 'n', 'v' }, '<Space>', '<Nop>', { silent = true })
 
