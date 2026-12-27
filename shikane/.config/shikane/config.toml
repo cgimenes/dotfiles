@@ -1,5 +1,6 @@
 [[profile]]
 name = "default"
+    exec = ["/home/oliveira/.local/bin/umbriel-trim-workspaces"]
     [[profile.output]]
     enable = true
     search = ["m=0x14E5", "s=", "v=Chimei Innolux Corporation"]
@@ -11,6 +12,7 @@ name = "default"
 
 [[profile]]
 name = "docked"
+    exec = ["/home/oliveira/.local/bin/umbriel-trim-workspaces"]
     [[profile.output]]
     enable = false
     search = ["m=0x14E5", "s=", "v=Chimei Innolux Corporation"]
@@ -25,6 +27,7 @@ name = "docked"
 
 [[profile]]
 name = "fallback"
+    exec = ["/home/oliveira/.local/bin/umbriel-trim-workspaces"]
     [[profile.output]]
     enable = true
     search = ["m=LC34G55T", "s=HNTW400421", "v=Samsung Electric Company"]
@@ -36,6 +39,7 @@ name = "fallback"
 
 [[profile]]
 name = "both"
+    exec = ["/home/oliveira/.local/bin/umbriel-trim-workspaces"]
     [[profile.output]]
     enable = true
     search = ["m=0x14E5", "s=", "v=Chimei Innolux Corporation"]
@@ -55,6 +59,7 @@ name = "both"
 
 [[profile]]
 name = "docked2"
+    exec = ["/home/oliveira/.local/bin/umbriel-trim-workspaces"]
     [[profile.output]]
     enable = false
     search = ["m=0x14E5", "s=", "v=Chimei Innolux Corporation"]
@@ -69,6 +74,7 @@ name = "docked2"
 
 [[profile]]
 name = "fallback2"
+    exec = ["/home/oliveira/.local/bin/umbriel-trim-workspaces"]
     [[profile.output]]
     enable = true
     search = ["m=DELL P3225QE", "s=8KBS984", "v=Dell Inc."]
@@ -80,6 +86,7 @@ name = "fallback2"
 
 [[profile]]
 name = "both2"
+    exec = ["/home/oliveira/.local/bin/umbriel-trim-workspaces"]
     [[profile.output]]
     enable = true
     search = ["m=DELL P3225QE", "s=8KBS984", "v=Dell Inc."]

@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+# Fold evacuated (non-persistent) workspaces back into the persistent ones of the
+# same output: extra index i goes to ((i - 1) % N) + 1, so 6 -> 1, 7 -> 2 with N = 5.
+# The whole plan is computed up front, because empty extra workspaces disappear and
+# shift the indices of the remaining ones.
+# Usage: umbriel-trim-workspaces [--dry-run]
+set -euo pipefail
+
+sleep 1
+
+dry_run=false
+[[ "${1:-}" == "--dry-run" ]] && dry_run=true
+
+umbriel_msg() {
+  if $dry_run; then echo "would run: umbriel msg $*"; else umbriel msg "$@"; fi
+}
+
+plan_moves() {
+  jq -rn \
+    --argjson workspaces "$(umbriel workspaces --json)" \
+    --argjson windows "$(umbriel windows --json)" '
+    $workspaces | group_by(.output)[]
+    | . as $output_workspaces
+    | ([.[] | select(.persistent)] | length) as $count
+    | select($count > 0)
+    | $output_workspaces[] | select(.persistent | not) | . as $extra
+    | $windows[] | select(.workspace == $extra.id)
+    | "\(.id) \($extra.output) \((($extra.index - 1) % $count) + 1)"'
+}
+
+original_focus=$(umbriel windows --json | jq -r '.[] | select(.focused) | .id' | head -n1)
+plan=$(plan_moves)
+
+while read -r window_id output target_index; do
+  [[ -n "$window_id" ]] || continue
+  umbriel_msg window-focus "$window_id"
+  umbriel_msg window-move-to-workspace-silent --index "$target_index" --output "$output"
+done <<<"$plan"
+
+[[ -n "$original_focus" ]] && umbriel_msg window-focus "$original_focus"
+exit 0

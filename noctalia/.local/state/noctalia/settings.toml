@@ -167,6 +167,7 @@ bar_limits_style = "ring"
 
     [plugin_settings."lfdominguez/claude-sessions".account_labels]
     "~/.claude" = "Mine"
+    "~/.claude-meo" = "MEO"
 
 [plugin_settings."noctalia/umbriel-companion"]
 panel_layer = "overlay"
@@ -260,7 +261,7 @@ glyph = "zoom-scan"
 type = "custom_button"
 
     [widget.Overview.actions]
-    left = "exec niri msg action toggle-overview"
+    left = "exec umbriel msg overview-toggle"
 
 [widget.bar]
 type = "lfdominguez/claude-sessions:bar"

@@ -1,11 +1,11 @@
 [output.eDP-1]
-workspaces = 5
+min_workspaces = 5
 
 [output.DP-1]
-workspaces = 5
+min_workspaces = 5
 
 [output.DP-2]
-workspaces = 5
+min_workspaces = 5
 # scale = 1.25
 # vrr = "fullscreen"
 # hdr = "auto"
