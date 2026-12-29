@@ -20,6 +20,7 @@ orca-agent-view.json
 paste-cache/
 plugins/
 jobs/
+sessions/
 store/
 rm-guard
 settings.json.bak
