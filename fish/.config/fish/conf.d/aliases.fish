@@ -7,6 +7,8 @@ function th
 end
 
 # Git
+alias g='git'
+alias ga='git add'
 alias gdsn='git diff --staged --name-only'
 alias lzg='lazygit'
 alias gst='git status'
@@ -27,33 +29,39 @@ alias n='nvim'
 alias nf="nvim -c 'call feedkeys(\"\<space>sf\")'"
 alias leetcode='nvim -c Leet'
 
-# ls -> eza
-
+# Replace ls with eza
 if command -v eza >/dev/null 2>&1
-  alias ls='eza --icons --group-directories-first'
-  alias lsa='ls -a'
-  alias l='ls -lah'
-  alias ll='ls -lh'
-  alias la='ls -lAh'
-  alias lt 'eza --tree --level=2 --long --icons --git'
-  alias lta 'lt -a'
+    alias ls='eza -lah --color=always --group-directories-first --icons=always'
+    alias ls='eza --color=always --group-directories-first --icons=always'
+    alias la='eza -a --color=always --group-directories-first --icons=always'  # all files and dirs
+    alias ll='eza -lh --color=always --group-directories-first --icons=always'  # long format
+    alias lt='eza -aT --long --git --level=2 --color=always --group-directories-first --icons=always' # tree listing
+    alias lT='eza -aT --long --git --color=always --group-directories-first --icons=always' # tree listing
+    alias l.="eza -a | grep -e '^\.'"                                     # show only dotfiles
 end
 
-# grep
+# Common use
+alias tarnow='tar -acf '
+alias untar='tar -zxvf '
+alias wget='wget -c '
+alias psmem='ps auxf | sort -nr -k 4'
+alias psmem10='ps auxf | sort -nr -k 4 | head -10'
+alias dir='dir --color=auto'
+alias vdir='vdir --color=auto'
 alias grep='grep --color=auto'
 alias egrep='egrep --color=auto'
 alias fgrep='fgrep --color=auto'
-
-# flags
+alias big="expac -H M '%m\t%n' | sort -h | nl"              # Sort installed packages according to size in MB
 alias df='df -h'
 alias free='free -m'
 alias mkdir='mkdir -p'
 
 # directory nav
-alias ...='../..'
-alias ....='../../..'
-alias .....='../../../..'
-alias ......='../../../../..'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
+alias .....='cd ../../../..'
+alias ......='cd ../../../../..'
 
 # hacks
 alias fv='fd --type f --hidden --exclude .git | fzf-tmux -p --reverse | xargs nvim'
@@ -67,3 +75,11 @@ alias lzd='lazydocker'
 
 # Pacman
 alias rmpkg='sudo paru -Rcsun'
+alias cleanup='sudo pacman -Rns (pacman -Qtdq)' # Cleanup orphaned packages
+alias mirror="sudo cachyos-rate-mirrors" # Get fastest mirrors
+alias rip="expac --timefmt='%Y-%m-%d %T' '%l\t%n %v' | sort | tail -200 | nl" # Recent installed packages
+alias gitpkg='pacman -Q | grep -i "\-git" | wc -l'          # List amount of -git packages
+alias update='sudo cachyos-rate-mirrors && sudo pacman -Syu'
+
+# Get the error messages from journalctl
+alias jctl="journalctl -p 3 -xb"
