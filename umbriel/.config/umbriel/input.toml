@@ -14,4 +14,5 @@ accel_profile = "flat"
 sensitivity = -0.2
 
 [input.cursor]
-theme = "Bibata-Modern-Classic"
+theme = "capitaine-cursors"
+size = 24

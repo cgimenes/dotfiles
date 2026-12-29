@@ -1,7 +1,10 @@
-[output.eDP-1]
+[output.DP-1]
+mode = "3840x2160@100"
+scale = 1.5
+focus_at_startup = true
 workspaces = 5
 
-[output.DP-1]
+[output.eDP-1]
 workspaces = 5
 
 [output.DP-2]

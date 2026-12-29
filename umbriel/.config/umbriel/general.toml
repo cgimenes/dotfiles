@@ -1,5 +1,5 @@
 [general]
-autostart = ["noctalia", "shikane", "foot -s"]
+autostart = ["noctalia", "foot -s"]
 focus_on_activate = true
 show_cheatsheet = false
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
