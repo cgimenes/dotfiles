@@ -31,7 +31,16 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
-enabled = false
+active_monitor_only = true
+auto_hide_reveal_delay_ms = 100
+enabled = true
+icon_size = 32
+launcher_position = "start"
+position = "left"
+reserve_space = false
+show_dots = true
+show_instance_count = false
+smart_auto_hide = true
 
 [idle]
 behavior_order = [ "screen-off", "lock", "idle-behavior", "lock-and-suspend" ]
