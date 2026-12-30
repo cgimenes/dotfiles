@@ -2,7 +2,7 @@
 blur = true
 
 [[window_rule]]
-match.app_id = ["^Spotify$", "^spotify$", "^slack$", "^io[.]github[.]nolight132[.]sonora$", "^sonora$"]
+match.app_id = ["^Spotify$", "^spotify$", "^slack$", "^steam$", "^io[.]github[.]nolight132[.]sonora$", "^sonora$"]
 default_workspace = 5
 
 [[window_rule]]

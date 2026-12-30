@@ -31,7 +31,7 @@ alias leetcode='nvim -c Leet'
 
 # Replace ls with eza
 if command -v eza >/dev/null 2>&1
-    alias ls='eza -lah --color=always --group-directories-first --icons=always'
+    alias l='eza -lah --color=always --group-directories-first --icons=always'
     alias ls='eza --color=always --group-directories-first --icons=always'
     alias la='eza -a --color=always --group-directories-first --icons=always'  # all files and dirs
     alias ll='eza -lh --color=always --group-directories-first --icons=always'  # long format

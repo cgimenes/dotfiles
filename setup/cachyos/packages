@@ -27,3 +27,6 @@ umbriel # wm
 wl-clipboard # wayland copy and paste
 yazi
 zoxide
+grim # screenshots
+satty # screenshots
+slurp # screenshots

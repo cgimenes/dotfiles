@@ -260,13 +260,16 @@ glyph = "zoom-scan"
 type = "custom_button"
 
     [widget.Overview.actions]
-    left = "exec niri msg action toggle-overview"
+    left = "exec umbriel msg overview-toggle"
 
 [widget.bar]
 type = "lfdominguez/claude-sessions:bar"
 
 [widget.bar_2]
 type = "noctalia/umbriel-companion:bar"
+
+[widget.battery]
+enabled = false
 
 [widget.bluetooth]
 enabled = false

@@ -16,7 +16,7 @@ show_cheatsheet = false
 # attach_modal_dialogs = false
 
 [environment]
-QT_QPA_PLATFORM = "wayland"
+QT_QPA_PLATFORM = "wayland;xcb"
 ELECTRON_OZONE_PLATFORM_HINT = "auto"
 QT_QPA_PLATFORMTHEME = "gtk3"
 QT_QPA_PLATFORMTHEME_QT6 = "gtk3"
